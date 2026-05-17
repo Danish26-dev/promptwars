@@ -1,0 +1,4 @@
+/* Minimal — most styling done via Tailwind / index.css */
+.App {
+    isolation: isolate;
+}

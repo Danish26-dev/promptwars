@@ -1,0 +1,15 @@
+.env
+backend/.env
+frontend/.env
+backend/Lib/
+backend/Scripts/
+backend/__pycache__/
+frontend/node_modules/
+frontend/build/
+node_modules/
+build/
+dist/
+*.log
+.pytest_cache/
+.mypy_cache/
+.vscode/
